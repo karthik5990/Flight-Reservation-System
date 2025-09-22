@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.Project_Flight</groupId>
-	<artifactId>Project_Flight</artifactId>
+	<artifactId>Flight_Reservation_System</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>Project_Flight</name>
 	<description>Demo project for Spring Boot</description>
